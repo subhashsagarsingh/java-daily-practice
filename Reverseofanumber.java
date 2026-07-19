@@ -1,4 +1,4 @@
-// Reverse a Number
+//WAP for Reverse a Number
 
 import java.util.*;
 
@@ -19,6 +19,6 @@ public class Reverseofanumber {
 
         System.out.println("Reverse Number: " + reverse);
 
-        sc.close();
+        // sc.close();
     }
 }
